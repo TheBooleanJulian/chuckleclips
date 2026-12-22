@@ -47,6 +47,8 @@
 
 ## Screenshots
 
+![Home page with the cast banner, headline and navigation](docs/screenshots/home.jpg)
+
 <p align="center">
   <img src="public/assets/cast-card/banner.jpg" alt="Hero section with cast banner" width="49%">
   <img src="public/assets/cast-card/cast-auntie-li.jpg" alt="Meet the Cast poster card" width="24%">
