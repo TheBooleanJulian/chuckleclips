@@ -47,6 +47,8 @@
 
 ## Screenshots
 
+![Home page with the cast banner, headline and navigation](docs/screenshots/home.jpg)
+
 <p align="center">
   <img src="public/assets/cast-card/banner.jpg" alt="Hero section with cast banner" width="49%">
   <img src="public/assets/cast-card/cast-auntie-li.jpg" alt="Meet the Cast poster card" width="24%">
@@ -350,12 +352,14 @@ This project follows [Semantic Versioning](https://semver.org/).
 - 30-minute response caching
 - Docker and Zeabur deployment configuration
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 This project is dual licensed.
 
-- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
-- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
 ---
 
